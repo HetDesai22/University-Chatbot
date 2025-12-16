@@ -1,0 +1,186 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Good morning",
+                "Hey there",
+                "What's up",
+                "How are you"
+            ],
+            "responses": [
+                "Hello! How can I assist you today?",
+                "Hi there! What would you like to know about the university?",
+                "I am fine! How can i help you."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you",
+                "Goodbye",
+                "Talk to you later",
+                "Thank You"
+            ],
+            "responses": [
+                "Goodbye! Have a great day!"
+            ]
+        },
+        {
+            "tag": "fees",
+            "patterns": [
+                "What is the fee?",
+                "Tell me about the fees",
+                "How much is the college fee?",
+                "Fees for first year",
+                "Tuition fee",
+                "What is the fees strcuture?"
+            ],
+            "responses": [
+                "The tuition fee for B.Tech is \u20b91,20,000 per year. Hostel fees vary from \u20b940,000 to \u20b960,000 depending on the room type. For a detailed breakdown, please visit the university's official fee structure page."
+            ]
+        },
+        {
+            "tag": "admission",
+            "patterns": [
+                "How do I apply?",
+                "Admission process",
+                "When does admission start?",
+                "Admission criteria"
+            ],
+            "responses": [
+                "Admissions open in April. You can apply online through our admission portal. Required documents include 10th and 12th mark sheets, ID proof, and passport-size photos."
+            ]
+        },
+        {
+            "tag": "hostel",
+            "patterns": [
+                "Hostel facility",
+                "Is hostel available?",
+                "Hostel fees",
+                "Room types in hostel"
+            ],
+            "responses": [
+                "Yes, our university provides hostel facilities for both boys and girls. Non-AC rooms cost \u20b940,000 per year, and AC rooms cost \u20b960,000. The hostel has 24/7 security, Wi-Fi, and mess facilities."
+            ]
+        },
+        {
+            "tag": "placement",
+            "patterns": [
+                "Placement details",
+                "Average package",
+                "Which companies visit?",
+                "Job opportunities"
+            ],
+            "responses": [
+                "Top companies like Infosys, TCS, and Wipro visit our campus. The average package is \u20b94.5 LPA, with the highest going up to \u20b912 LPA in recent years."
+            ]
+        },
+        {
+            "tag": "course",
+            "patterns": [
+                "Courses offered",
+                "Available courses",
+                "List of branches",
+                "Engineering courses"
+            ],
+            "responses": [
+                "We offer courses in Computer Engineering, Information Technology, Mechanical Engineering, Civil Engineering, and Electronics & Communication."
+            ]
+        },
+        {
+            "tag": "scholarship",
+            "patterns": [
+                "Scholarships available?",
+                "Scholarship criteria",
+                "Financial aid",
+                "Government scholarships"
+            ],
+            "responses": [
+                "Our university supports various government scholarships such as NSP and AICTE-based schemes. Scholarships are merit-based and income-based. Please check our scholarship portal for details."
+            ]
+        },
+        {
+            "tag": "library",
+            "patterns": [
+                "Library facilities",
+                "Library timing",
+                "Is there a library?",
+                "Books available"
+            ],
+            "responses": [
+                "Yes, the university library is open from 8 AM to 8 PM. It has over 50,000 books and digital access to journals and e-books."
+            ]
+        },
+        {
+            "tag": "default",
+            "patterns": [],
+            "responses": [
+                "Sorry, I didn\u2019t understand that. You can ask me about fees, hostel, admission, courses, or placements."
+            ]
+        },
+        {
+            "tag": "canteen",
+            "patterns": [
+                "What food is available in the canteen?",
+                "Canteen menu",
+                "Is there a canteen?",
+                "Tell me about the college food"
+            ],
+            "responses": [
+                "Yes, the college has a clean and affordable canteen. You can find items like poha, samosa, thali, sandwiches, and fruit juices. Menu is updated weekly."
+            ]
+        },
+        {
+            "tag": "documents",
+            "patterns": [
+                "What documents are required for admission?",
+                "Admission documents",
+                "Documents needed to apply",
+                "What should I bring when applying?"
+            ],
+            "responses": [
+                "You will need 10th and 12th mark sheets, Aadhar card, passport-size photos, and category certificate (if applicable)."
+            ]
+        },
+        {
+            "tag": "events",
+            "patterns": [
+                "Are there any college events?",
+                "List of annual events",
+                "Cultural fests",
+                "Technical events"
+            ],
+            "responses": [
+                "Our college organizes technical fests, cultural days, hackathons, and seminars throughout the year. Major events include TechSpark and YouthFest."
+            ]
+        },
+        {
+            "tag": "transport",
+            "patterns": [
+                "Is college bus available?",
+                "Transport facilities",
+                "How can I reach the college?",
+                "Bus timings"
+            ],
+            "responses": [
+                "Yes, the college provides transport facilities across the city. Bus routes and timings are available on the student portal."
+            ]
+        },
+        {
+            "tag": "exam",
+            "patterns": [
+                "When are semester exams?",
+                "Exam timetable",
+                "Exam dates",
+                "How to check exam schedule?"
+            ],
+            "responses": [
+                "Semester exams are conducted in December and May. The exam timetable is published on the notice board and student portal at least one month in advance."
+            ]
+        }
+    ]
+}
